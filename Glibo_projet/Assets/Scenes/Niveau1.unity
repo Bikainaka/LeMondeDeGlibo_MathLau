@@ -14939,7 +14939,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AfficherVariable
   variable: {fileID: 11400000, guid: 13c575bbb89e6fb4491635cad628fdf5, type: 2}
-  prefixe: 'Points : '
+  prefixe: 'x '
 --- !u!1 &1693100523
 GameObject:
   m_ObjectHideFlags: 0
@@ -15818,12 +15818,16 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3546868502241390672, guid: 61b67707eca8b45929d8ccbab195c0ea, type: 3}
       propertyPath: actions.Array.size
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3546868502241390672, guid: 61b67707eca8b45929d8ccbab195c0ea, type: 3}
       propertyPath: 'actions.Array.data[0]'
       value: 
       objectReference: {fileID: 1862511018}
+    - target: {fileID: 3546868502241390672, guid: 61b67707eca8b45929d8ccbab195c0ea, type: 3}
+      propertyPath: 'actions.Array.data[1]'
+      value: 
+      objectReference: {fileID: 1862511025}
     - target: {fileID: 3546868502241390672, guid: 61b67707eca8b45929d8ccbab195c0ea, type: 3}
       propertyPath: conditions.Array.size
       value: 1
@@ -15842,6 +15846,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1972909440845386661, guid: 61b67707eca8b45929d8ccbab195c0ea, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1862511018}
+    - targetCorrespondingSourceObject: {fileID: 1972909440845386661, guid: 61b67707eca8b45929d8ccbab195c0ea, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1862511025}
   m_SourcePrefab: {fileID: 100100000, guid: 61b67707eca8b45929d8ccbab195c0ea, type: 3}
 --- !u!1 &1862511017 stripped
 GameObject:
@@ -15861,8 +15868,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.SceneAction
   operation: 0
-  sceneAsset: {fileID: 102900000, guid: 65e1173afac2c744a9d4bdd1015a423d, type: 3}
-  scenePath: Assets/Scenes/SuccesNiv2.unity
+  sceneAsset: {fileID: 102900000, guid: 450d56d93f663da40973e06d0c90ce9b, type: 3}
+  scenePath: Assets/Scenes/SuccesNiv1.unity
   additive: 0
 --- !u!114 &1862511019
 MonoBehaviour:
@@ -15884,6 +15891,24 @@ MonoBehaviour:
   intThreshold: 35
   boolThreshold: 0
   stringThreshold: 
+--- !u!114 &1862511025
+MonoBehaviour:
+  m_ObjectHideFlags: 2
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1862511017}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76b72530ebdb347f183b4a6e502bd4e6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.VariableAction
+  targetVariable: {fileID: 11400000, guid: 13c575bbb89e6fb4491635cad628fdf5, type: 2}
+  valueMode: 0
+  floatValue: 0
+  intValue: 0
+  boolValue: 0
+  stringValue: 
 --- !u!1 &1892090538
 GameObject:
   m_ObjectHideFlags: 0

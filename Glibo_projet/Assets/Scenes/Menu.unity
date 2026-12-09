@@ -1511,14 +1511,14 @@ RectTransform:
   m_GameObject: {fileID: 903916555}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.2121, y: 1.2121, z: 1.2121}
+  m_LocalScale: {x: 1.6834857, y: 1.6834857, z: 1.6834857}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 578916016}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 341, y: 19}
+  m_AnchoredPosition: {x: 337, y: 23}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &903916557
@@ -1809,14 +1809,14 @@ RectTransform:
   m_GameObject: {fileID: 1099501106}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.288907, y: 1.2669696, z: 1.2669696}
+  m_LocalScale: {x: 3.179063, y: 1.7596941, z: 1.7596941}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 578916016}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 309.5, y: -78}
+  m_AnchoredPosition: {x: 350, y: -110}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1099501108
@@ -1984,7 +1984,7 @@ RectTransform:
   m_GameObject: {fileID: 1158548230}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.2652, y: 1.2652, z: 1.2652}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 578916016}
@@ -2079,6 +2079,18 @@ MonoBehaviour:
       - m_Target: {fileID: 1504803890}
         m_TargetAssemblyTypeName: OkBye, Assembly-CSharp
         m_MethodName: Quitter
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 638908269}
+        m_TargetAssemblyTypeName: UnityEngine.AudioSource, UnityEngine
+        m_MethodName: Play
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2628,14 +2640,14 @@ RectTransform:
   m_GameObject: {fileID: 1615077983}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 5.42593, y: 5.42593, z: 5.42593}
+  m_LocalScale: {x: 6.144866, y: 6.144866, z: 6.144866}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 578916016}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -357.0265, y: 291}
+  m_AnchoredPosition: {x: -453, y: 363}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1615077985

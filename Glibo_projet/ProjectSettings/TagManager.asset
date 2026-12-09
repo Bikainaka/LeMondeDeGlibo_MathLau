@@ -9,6 +9,7 @@ TagManager:
   - BallonNormal
   - BallonBonus
   - BallonPiege
+  - BallonChat
   layers:
   - Default
   - TransparentFX
